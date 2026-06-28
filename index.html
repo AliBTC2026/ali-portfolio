@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ali N. Alsefri — AI Specialist portfolio covering data science, machine learning, business intelligence, dashboards, and application support." />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Ali N. Alsefri | AI Specialist Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Ali Alsefri home">
+      <span class="brand-mark">AA</span>
+      <span>Ali Alsefri</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="ghost-btn" id="themeToggle" aria-label="Toggle theme"><i data-lucide="moon"></i></button>
+      <button class="ghost-btn" id="langToggle" aria-label="Switch language">AR</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu"><i data-lucide="menu"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse-dot"></span><span data-i18n="eyebrow">AI Specialist · Data Science · Business Intelligence</span></div>
+        <h1 data-i18n="heroTitle">Building intelligent dashboards, data products, and AI-powered solutions.</h1>
+        <p class="hero-text" data-i18n="heroText">I am an IT graduate and AI Specialist with hands-on experience in Python, SQL, Power BI, machine learning, deep learning, and transformer-based architectures.</p>
+        <div class="hero-actions">
+          <a class="primary-btn magnetic" href="#projects"><span data-i18n="viewWork">View Work</span><i data-lucide="arrow-right"></i></a>
+          <a class="secondary-btn" href="mailto:by3lin@gmail.com"><i data-lucide="send"></i><span data-i18n="hireMe">Contact Me</span></a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>80+</strong><span data-i18n="usersSupported">Users supported</span></div>
+          <div><strong>85%</strong><span data-i18n="sla">Tickets within SLA</span></div>
+          <div><strong>2024</strong><span data-i18n="itGrad">IT graduate</span></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal delay-1">
+        <div class="orb-card tilt-card">
+          <div class="orb-topline"><span></span><span></span><span></span></div>
+          <div class="profile-ring">
+            <div class="profile-core">AI</div>
+          </div>
+          <h2>Ali N. Alsefri</h2>
+          <p data-i18n="cardRole">AI Specialist at Baud Telecom Company</p>
+          <div class="floating-tags">
+            <span>Python</span><span>SQL</span><span>Power BI</span><span>ML</span><span>Dashboards</span>
+          </div>
+        </div>
+        <div class="mini-card code-card tilt-card">
+          <span class="code-line">const insight = data.map(action)</span>
+          <span class="code-line muted">model.evaluate(metrics)</span>
+          <span class="code-line">dashboard.publish()</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="about">
+      <div class="section-heading reveal">
+        <span class="kicker" data-i18n="aboutKicker">Profile</span>
+        <h2 data-i18n="aboutTitle">From raw data to decisions.</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-card reveal">
+          <i data-lucide="brain-circuit"></i>
+          <h3 data-i18n="aiFocus">AI & ML Focus</h3>
+          <p data-i18n="aiFocusText">Developing machine learning and deep learning models, including transformer-based approaches and model evaluation workflows.</p>
+        </article>
+        <article class="glass-card reveal delay-1">
+          <i data-lucide="bar-chart-3"></i>
+          <h3 data-i18n="biFocus">BI & Dashboards</h3>
+          <p data-i18n="biFocusText">Building Power BI dashboards, KPI monitoring, SQL/Python data transformations, and actionable business reporting.</p>
+        </article>
+        <article class="glass-card reveal delay-2">
+          <i data-lucide="headphones"></i>
+          <h3 data-i18n="supportFocus">Application Support</h3>
+          <p data-i18n="supportFocusText">L1/L2 support, incident troubleshooting, system monitoring, documentation, escalation, and SLA-driven operations.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad split" id="experience">
+      <div class="section-heading sticky-heading reveal">
+        <span class="kicker" data-i18n="journeyKicker">Career</span>
+        <h2 data-i18n="journeyTitle">Experience timeline.</h2>
+        <p data-i18n="journeyText">A concise path through AI, data, application support, training, and IT fundamentals.</p>
+      </div>
+      <div class="timeline reveal delay-1">
+        <div class="timeline-item active">
+          <span class="date">Feb 2026 — Present</span>
+          <h3>AI Specialist · Baud Telecom Company</h3>
+          <p>Power BI dashboards, SQL/Python data analysis, KPI monitoring, stakeholder reporting, and operational recommendations.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">Mar 2025 — Jun 2025</span>
+          <h3>Application Support · Saudi Ground Service Company</h3>
+          <p>Delivered L1/L2 support for 80+ users, resolved 85% of tickets within SLA, monitored systems, escalated issues, and documented solutions.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">Aug 2024 — Nov 2024</span>
+          <h3>Data Science & AI Bootcamp · Le Wagon / SDA</h3>
+          <p>Python, SQL, Jupyter, decision science, statistical inference, regression, ML, deep learning, transformers, and model evaluation.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">Sep 2019 — May 2024</span>
+          <h3>Bachelor’s Degree in Information Technology · University of Jeddah</h3>
+          <p>IT foundations, systems thinking, data workflows, software concepts, and networking fundamentals.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="projects">
+      <div class="section-heading reveal">
+        <span class="kicker" data-i18n="projectsKicker">Selected Work</span>
+        <h2 data-i18n="projectsTitle">Interactive project cards.</h2>
+      </div>
+      <div class="filter-row reveal">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="ai">AI</button>
+        <button class="filter" data-filter="bi">BI</button>
+        <button class="filter" data-filter="support">Support</button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card reveal" data-category="ai">
+          <div class="project-icon"><i data-lucide="bot"></i></div>
+          <h3>MediSure AI Chatbot</h3>
+          <p>AI-powered chatbot for personalized food recommendations and medication-combination risk detection.</p>
+          <div class="chips"><span>NLP</span><span>Healthcare AI</span><span>Recommendation</span></div>
+        </article>
+        <article class="project-card reveal delay-1" data-category="bi">
+          <div class="project-icon"><i data-lucide="layout-dashboard"></i></div>
+          <h3>Executive KPI Dashboards</h3>
+          <p>Business dashboards and reporting outputs built to help stakeholders monitor operations and decisions.</p>
+          <div class="chips"><span>Power BI</span><span>SQL</span><span>KPIs</span></div>
+        </article>
+        <article class="project-card reveal delay-2" data-category="ai">
+          <div class="project-icon"><i data-lucide="activity"></i></div>
+          <h3>ML Model Evaluation Lab</h3>
+          <p>Model experimentation, feature engineering, performance metrics, and validation for applied ML use cases.</p>
+          <div class="chips"><span>Python</span><span>Scikit-learn</span><span>Metrics</span></div>
+        </article>
+        <article class="project-card reveal delay-3" data-category="support">
+          <div class="project-icon"><i data-lucide="shield-check"></i></div>
+          <h3>SLA Support Operations</h3>
+          <p>Incident handling, documentation, monitoring, escalation, and structured support for 80+ business users.</p>
+          <div class="chips"><span>L1/L2</span><span>SOPs</span><span>Monitoring</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad" id="skills">
+      <div class="section-heading reveal">
+        <span class="kicker" data-i18n="skillsKicker">Stack</span>
+        <h2 data-i18n="skillsTitle">Technical and soft skills.</h2>
+      </div>
+      <div class="skills-wrap reveal">
+        <div class="skill-meter" data-percent="92"><span>Python / Pandas / NumPy</span><b>92%</b><em></em></div>
+        <div class="skill-meter" data-percent="88"><span>SQL & Data Transformation</span><b>88%</b><em></em></div>
+        <div class="skill-meter" data-percent="90"><span>Power BI Dashboards</span><b>90%</b><em></em></div>
+        <div class="skill-meter" data-percent="84"><span>Machine Learning</span><b>84%</b><em></em></div>
+        <div class="skill-meter" data-percent="86"><span>Application Support</span><b>86%</b><em></em></div>
+      </div>
+      <div class="marquee reveal delay-1" aria-label="skills marquee">
+        <div class="marquee-track">
+          <span>Leadership</span><span>Teamwork</span><span>Creativity</span><span>Problem Solving</span><span>Critical Thinking</span><span>Communication</span><span>Time Management</span>
+          <span>Leadership</span><span>Teamwork</span><span>Creativity</span><span>Problem Solving</span><span>Critical Thinking</span><span>Communication</span><span>Time Management</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad contact" id="contact">
+      <div class="contact-card reveal">
+        <span class="kicker" data-i18n="contactKicker">Available for collaboration</span>
+        <h2 data-i18n="contactTitle">Let’s turn data into action.</h2>
+        <p data-i18n="contactText">Open to AI, data science, BI, dashboarding, and application support opportunities.</p>
+        <div class="contact-links">
+          <a href="mailto:by3lin@gmail.com"><i data-lucide="mail"></i>by3lin@gmail.com</a>
+          <a href="tel:+966560697567"><i data-lucide="phone"></i>056 069 7567</a>
+          <a href="https://www.linkedin.com/search/results/all/?keywords=Ali%20Alsefri" target="_blank" rel="noreferrer"><i data-lucide="linkedin"></i>LinkedIn</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer"><i data-lucide="github"></i>GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Ali N. Alsefri. Built for GitHub Pages.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js"></script>
+</body>
+</html>
